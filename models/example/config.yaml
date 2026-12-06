@@ -1,0 +1,6 @@
+models:
+    - name: third
+      columns:
+        - name: country
+          tests:
+            - not null
