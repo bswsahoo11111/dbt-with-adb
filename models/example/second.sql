@@ -1,0 +1,1 @@
+select * from {{ source('f1_raw','traffic_data') }}
