@@ -1,1 +1,3 @@
-select * from {{ source('f1_raw','traffic_data') }}
+{{ config(materialized='view') }}
+
+select * from {{ source('dbt_bsahoo','stg') }}
