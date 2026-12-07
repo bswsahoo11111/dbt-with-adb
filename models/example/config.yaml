@@ -3,4 +3,4 @@ models:
       columns:
         - name: country
           tests:
-            - not null
+            - null

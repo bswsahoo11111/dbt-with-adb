@@ -1,1 +1,0 @@
-select * from {{ ref('second') }} limit 20
